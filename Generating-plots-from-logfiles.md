@@ -1,2 +1,9 @@
-* Plot innovations (compare estimated position to measured)
+* Innovations (compare estimated position to measured)
  * `mavgraph.py log13.bin VPKF.VIX VPKF.VIY VPKF.VIZ`
+* Visual position
+ * `mavgraph.py <log_file> VPOS.x VPOS.y VPOS.z`
+* EKF evaluated position
+ * `mavgraph.py <log_file> NKF1.PN NKF1.PE NKF1.PD`
+* Latency from image capture time to receipt in pixhawk
+ * `mavgraph.py <log_file> "VPOS.TimeUS/1000-VPOS.SampleUS"`
+ 

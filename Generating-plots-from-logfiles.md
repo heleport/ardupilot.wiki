@@ -1,3 +1,6 @@
+* VPOZ.z is front/back (y)
+* VPOZ.y is up/down (z)
+* VPOZ.x is left/right (x)
 * Innovations (compare estimated position to measured)
  * `mavgraph.py log13.bin VPKF.VIX VPKF.VIY VPKF.VIZ`
 * Visual position

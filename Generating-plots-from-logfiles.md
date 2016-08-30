@@ -10,5 +10,5 @@
 * Latency from image capture time to receipt in pixhawk
  * `mavgraph.py <log_file> "VPOS.TimeUS/1000-VPOS.SampleUS"`
 * Dumping to CSV
-** https://github.com/PX4/Firmware/tree/master/Tools/sdlog2
+ * https://github.com/PX4/Firmware/tree/master/Tools/sdlog2
  

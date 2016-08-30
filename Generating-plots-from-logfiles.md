@@ -9,4 +9,6 @@
  * `mavgraph.py <log_file> NKF1.PN NKF1.PE NKF1.PD`
 * Latency from image capture time to receipt in pixhawk
  * `mavgraph.py <log_file> "VPOS.TimeUS/1000-VPOS.SampleUS"`
+* Dumping to CSV
+** https://github.com/PX4/Firmware/tree/master/Tools/sdlog2
  

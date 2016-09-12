@@ -12,4 +12,5 @@
 * Dumping to CSV
  * https://github.com/PX4/Firmware/tree/master/Tools/sdlog2
  * `python sdlog2_dump.py log4.bin -m VPKF > log4.csv`
- 
+* Misc
+ * Count unique values `pbpaste | sort | uniq | wc -l` 
